@@ -1,0 +1,33 @@
+i {
+    color: rgb(0, 0, 0);
+}
+
+div {
+    border: 1px solid black;
+    width: 200px;
+    padding: 50px ;
+    transition: 0.5s;
+}
+
+div button {
+    padding: 10px 50px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+}
+
+body {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+div:hover {
+    background-color: red;
+    color: white;
+}
+
+div:hover button {
+    background-color: white;
+    color: red;
+}
